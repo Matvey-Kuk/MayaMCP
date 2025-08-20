@@ -1,4 +1,5 @@
 # Maya MCP
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/PatrickPalmer/MayaMCP)](https://archestra.ai/mcp-catalog/patrickpalmer__mayamcp)
 Model Context Protocol (MCP) server implementation for Autodesk Maya
 
 Tested with Maya 2023, 2025.
